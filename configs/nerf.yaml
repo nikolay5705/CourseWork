@@ -1,0 +1,16 @@
+tsdf:
+  voxel_size: 0.005 # розмір вокселя (метри), 0.002 = дуже детально, але потребує 4x більше RAM, 0.005 = баланс якості та пам'яті (рекомендовано), 0.010 = швидко, менше деталей
+  trunc_mult: 4.0     
+  depth_scale: 1000.0
+  depth_max: 3.0       
+
+camera:
+  fx: 383.4
+  fy: 383.4
+  cx: 319.6
+  cy: 242.8
+  width: 640
+  height: 480
+
+output_mesh: outputs/nerf_tsdf/mesh.ply
+output_pcd:  outputs/nerf_tsdf/cloud.ply

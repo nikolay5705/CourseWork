@@ -1,0 +1,16 @@
+camera:
+  focal: 718.8 # фокусна відстань (пікселі)
+  baseline: 0.12 # базис між камерами (метри)
+
+sgm:
+  num_disparities: 128 # діапазон диспаратності, кратне 16 (16..256)
+  block_size: 7 # розмір блоку, непарне 3-11
+  p1_coeff: 8 # коефіцієнт штрафу P1
+  p2_coeff: 32 # коефіцієнт штрафу P2
+  uniqueness_ratio: 10 # перевірка унікальності (%)
+  speckle_window: 100 # вікно фільтру плям
+  speckle_range: 32 # діапазон фільтру плям
+
+output: outputs/stereo/result.ply
+disparity_img: outputs/stereo/disparity.png
+screenshot: outputs/stereo/screenshot.png
